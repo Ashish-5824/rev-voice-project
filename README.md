@@ -38,4 +38,10 @@ Start the app:
 npm start
 Open your browser at http://localhost:3000 and start talking to the AI.
 
+<img width="1865" height="968" alt="image" src="https://github.com/user-attachments/assets/aa34e5b8-5033-4774-95c2-dbd14bad6b50" />
+
+<img width="1857" height="915" alt="image" src="https://github.com/user-attachments/assets/0dcdfda4-e39a-413f-9202-609f3bcb396a" />
+
+
+
 

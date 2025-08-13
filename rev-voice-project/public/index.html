@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rev — Revolt Motors (Gemini Live)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <header class="header">
+          <h1>Talk to <span class="brand">Rev</span></h1>
+          <div class="status">
+            <span id="conn">Disconnected</span>
+            <span id="dot" class="dot off"></span>
+          </div>
+        </header>
+
+        <div class="controls">
+          <button id="btnMic" class="btn">🎙️ Start / Stop</button>
+          <button id="btnInterrupt" class="btn btn-secondary" title="Interrupt bot instantly">⏸️ Interrupt</button>
+        </div>
+
+        <div class="hints">
+          <p>Try: “Tell me about the Revolt RV400 features.”</p>
+          <p>Then interrupt mid-reply by clicking <strong>Interrupt</strong> and speaking again.</p>
+        </div>
+
+        <div class="log" id="log"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
